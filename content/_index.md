@@ -40,11 +40,12 @@ Feel free to reach out to me (my socials are at the bottom) and check out my blo
         </a>
     </div>
 </div>
-
-<div style="font-family: monospace; font-size: 12px; display: flex; align-items: center; gap: 8px;">
-    <a href="https://calwebring.com/prev?current=lukegonsalves.com">←</a>
-    <a href="https://calwebring.com">
-        <img src="https://calwebring.com/badge.png" width="36" />
-    </a>
-    <a href="https://calwebring.com/next?current=lukegonsalves.com">→</a>
-</div>
+<center>
+    <div style="font-family: monospace; font-size: 12px; display: flex; align-items: center; gap: 8px;">
+        <a href="https://calwebring.com/prev?current=lukegonsalves.com">←</a>
+        <a href="https://calwebring.com">
+            <img src="https://www.calwebring.com/badge.png" width="36">
+        </a>
+        <a href="https://calwebring.com/next?current=lukegonsalves.com">→</a>
+    </div>
+</center>
